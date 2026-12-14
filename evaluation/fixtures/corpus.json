@@ -1,0 +1,182 @@
+[
+  {
+    "url": "https://fixtures.researchpilot.example/cedar-flint/brief",
+    "title": "Cedar and Flint telemetry pilot",
+    "content": "Cedar collected readings every 10 minutes compared with Flint at every 15 minutes.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/cedar-flint/outcomes",
+    "title": "Cedar and Flint telemetry outcomes",
+    "content": "The Cedar pilot missed 4 of 100 scheduled readings after battery depletion.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/mango-orchard/brief",
+    "title": "Mango Orchard cooling operations",
+    "content": "The insulated Mango Orchard storage room held 18 crates per batch.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/mango-orchard/outcomes",
+    "title": "Mango Orchard cooling outcomes",
+    "content": "The insulated room used 12 kilowatt-hours over the six-hour test.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/opal-transit/brief",
+    "title": "Opal Transit fare pilot",
+    "content": "Opal Transit recorded 460 tap-ins across two trial routes.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/opal-transit/outcomes",
+    "title": "Opal Transit opportunity outcomes",
+    "content": "The trial identified an opportunity to place one additional reader at West Gate.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/silver-pond/brief",
+    "title": "Silver Pond filter maintenance",
+    "content": "The mesh cartridge was cleaned every 7 days compared with 14 days for the ceramic cartridge.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/silver-pond/outcomes",
+    "title": "Silver Pond filter outcomes",
+    "content": "The ceramic cartridge increased sampling turnaround by 20 minutes.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/iris-library/brief",
+    "title": "Iris Library reservation brief",
+    "content": "Iris Library offered four reservable study rooms during the trial.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/iris-library/outcomes",
+    "title": "Iris Library reservation outcomes",
+    "content": "The Tuesday waiting list contained nine students.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/pine-packaging/brief",
+    "title": "Pine Packaging trial costs",
+    "content": "The reusable Pine Packaging tray cost 32 credits per unit.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/pine-packaging/outcomes",
+    "title": "Pine Packaging risks outcomes",
+    "content": "A limitation was the lack of drop tests for the taller tray.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/lumen-classroom/brief",
+    "title": "Lumen Classroom tutoring protocol",
+    "content": "The Lumen Classroom trial assigned 24 learners to four groups.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/lumen-classroom/outcomes",
+    "title": "Lumen Classroom learning outcomes",
+    "content": "Eighteen learners submitted both entry and exit quizzes.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/coral-basin/brief",
+    "title": "Coral Basin sampling methods",
+    "content": "The shore protocol took 12 minutes compared with 27 minutes for the boat protocol.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/coral-basin/outcomes",
+    "title": "Coral Basin sampling outcomes",
+    "content": "The field log recorded rain during three boat sampling windows.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/atlas-canteen/brief",
+    "title": "Atlas Canteen forecasting experiment",
+    "content": "Atlas Canteen generated a daily forecast for six menu items.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/atlas-canteen/outcomes",
+    "title": "Atlas Canteen stock outcomes",
+    "content": "The closing count showed 14 unsold portions on Thursday.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/brass-studio/brief",
+    "title": "Brass Studio rehearsal plan",
+    "content": "Brass Studio opened two rehearsal booths on weekday evenings.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/brass-studio/outcomes",
+    "title": "Brass Studio booking outcomes",
+    "content": "The Friday attendance register counted 31 arrivals.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/violet-grid/brief",
+    "title": "Violet Grid battery test",
+    "content": "Battery A delivered 6 hours compared with 8 hours for Battery B under the same load.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/violet-grid/outcomes",
+    "title": "Violet Grid battery outcomes",
+    "content": "The second cycle for Battery B was excluded after a sensor fault.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/quartz-clinic/brief",
+    "title": "Quartz Clinic scheduling simulation",
+    "content": "The Quartz Clinic simulation reserved three appointments per shift for walk-ins.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/quartz-clinic/outcomes",
+    "title": "Quartz Clinic scheduling outcomes",
+    "content": "The simulated peak queue reached 11 appointments.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/harbor-market/brief",
+    "title": "Harbor Market inventory notes",
+    "content": "The Harbor Market team counted 72 inventory items at opening.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/harbor-market/outcomes",
+    "title": "Harbor Market risk opportunity outcomes",
+    "content": "A risk arose when the barcode reader failed to scan two labels.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/juniper-ferry/brief",
+    "title": "Juniper Ferry maintenance schedule",
+    "content": "The weekday window allowed 90 minutes compared with 150 minutes on Sunday.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/juniper-ferry/outcomes",
+    "title": "Juniper Ferry service outcomes",
+    "content": "The dry run left 25 minutes for inspection after cleaning.",
+    "published_date": "2026-03-15"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/ember-recycling/brief",
+    "title": "Ember Recycling sorting pilot",
+    "content": "Ember Recycling labelled five collection bins for the pilot.",
+    "published_date": "2026-02-10"
+  },
+  {
+    "url": "https://fixtures.researchpilot.example/ember-recycling/outcomes",
+    "title": "Ember Recycling sorting outcomes",
+    "content": "The first audit placed 13 of 80 items in the wrong bin.",
+    "published_date": "2026-03-15"
+  }
+]

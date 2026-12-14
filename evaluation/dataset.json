@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cedar-flint",
+    "objective": "Compare Cedar and Flint telemetry results and risks.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/cedar-flint/brief",
+        "text": "Cedar collected readings every 10 minutes compared with Flint at every 15 minutes."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/cedar-flint/outcomes",
+        "text": "The Cedar pilot missed 4 of 100 scheduled readings after battery depletion."
+      }
+    ]
+  },
+  {
+    "id": "mango-orchard",
+    "objective": "Assess the Mango Orchard cooling trial.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/mango-orchard/brief",
+        "text": "The insulated Mango Orchard storage room held 18 crates per batch."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/mango-orchard/outcomes",
+        "text": "The insulated room used 12 kilowatt-hours over the six-hour test."
+      }
+    ]
+  },
+  {
+    "id": "opal-transit",
+    "objective": "Identify opportunities in the Opal Transit fare pilot.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/opal-transit/brief",
+        "text": "Opal Transit recorded 460 tap-ins across two trial routes."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/opal-transit/outcomes",
+        "text": "The trial identified an opportunity to place one additional reader at West Gate."
+      }
+    ]
+  },
+  {
+    "id": "silver-pond",
+    "objective": "Compare Silver Pond filter service intervals.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/silver-pond/brief",
+        "text": "The mesh cartridge was cleaned every 7 days compared with 14 days for the ceramic cartridge."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/silver-pond/outcomes",
+        "text": "The ceramic cartridge increased sampling turnaround by 20 minutes."
+      }
+    ]
+  },
+  {
+    "id": "iris-library",
+    "objective": "Summarize the Iris Library reservation service.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/iris-library/brief",
+        "text": "Iris Library offered four reservable study rooms during the trial."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/iris-library/outcomes",
+        "text": "The Tuesday waiting list contained nine students."
+      }
+    ]
+  },
+  {
+    "id": "pine-packaging",
+    "objective": "Review costs and risks for Pine Packaging.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/pine-packaging/brief",
+        "text": "The reusable Pine Packaging tray cost 32 credits per unit."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/pine-packaging/outcomes",
+        "text": "A limitation was the lack of drop tests for the taller tray."
+      }
+    ]
+  },
+  {
+    "id": "lumen-classroom",
+    "objective": "Assess the Lumen Classroom tutoring pilot.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/lumen-classroom/brief",
+        "text": "The Lumen Classroom trial assigned 24 learners to four groups."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/lumen-classroom/outcomes",
+        "text": "Eighteen learners submitted both entry and exit quizzes."
+      }
+    ]
+  },
+  {
+    "id": "coral-basin",
+    "objective": "Compare Coral Basin water sampling methods.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/coral-basin/brief",
+        "text": "The shore protocol took 12 minutes compared with 27 minutes for the boat protocol."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/coral-basin/outcomes",
+        "text": "The field log recorded rain during three boat sampling windows."
+      }
+    ]
+  },
+  {
+    "id": "atlas-canteen",
+    "objective": "Evaluate the Atlas Canteen stock forecasting trial.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/atlas-canteen/brief",
+        "text": "Atlas Canteen generated a daily forecast for six menu items."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/atlas-canteen/outcomes",
+        "text": "The closing count showed 14 unsold portions on Thursday."
+      }
+    ]
+  },
+  {
+    "id": "brass-studio",
+    "objective": "Investigate capacity in the Brass Studio rehearsal pilot.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/brass-studio/brief",
+        "text": "Brass Studio opened two rehearsal booths on weekday evenings."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/brass-studio/outcomes",
+        "text": "The Friday attendance register counted 31 arrivals."
+      }
+    ]
+  },
+  {
+    "id": "violet-grid",
+    "objective": "Compare Violet Grid battery test results.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/violet-grid/brief",
+        "text": "Battery A delivered 6 hours compared with 8 hours for Battery B under the same load."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/violet-grid/outcomes",
+        "text": "The second cycle for Battery B was excluded after a sensor fault."
+      }
+    ]
+  },
+  {
+    "id": "quartz-clinic",
+    "objective": "Summarize scheduling changes in the Quartz Clinic simulation.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/quartz-clinic/brief",
+        "text": "The Quartz Clinic simulation reserved three appointments per shift for walk-ins."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/quartz-clinic/outcomes",
+        "text": "The simulated peak queue reached 11 appointments."
+      }
+    ]
+  },
+  {
+    "id": "harbor-market",
+    "objective": "Identify Harbor Market inventory risks and opportunities.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/harbor-market/brief",
+        "text": "The Harbor Market team counted 72 inventory items at opening."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/harbor-market/outcomes",
+        "text": "A risk arose when the barcode reader failed to scan two labels."
+      }
+    ]
+  },
+  {
+    "id": "juniper-ferry",
+    "objective": "Compare Juniper Ferry maintenance windows.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/juniper-ferry/brief",
+        "text": "The weekday window allowed 90 minutes compared with 150 minutes on Sunday."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/juniper-ferry/outcomes",
+        "text": "The dry run left 25 minutes for inspection after cleaning."
+      }
+    ]
+  },
+  {
+    "id": "ember-recycling",
+    "objective": "Assess the Ember Recycling sorting pilot.",
+    "expected": [
+      {
+        "url": "https://fixtures.researchpilot.example/ember-recycling/brief",
+        "text": "Ember Recycling labelled five collection bins for the pilot."
+      },
+      {
+        "url": "https://fixtures.researchpilot.example/ember-recycling/outcomes",
+        "text": "The first audit placed 13 of 80 items in the wrong bin."
+      }
+    ]
+  }
+]

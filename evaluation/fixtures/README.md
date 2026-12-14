@@ -1,0 +1,1 @@
+These 30 original synthetic documents describe fictional pilots. They are released under CC0 1.0. URLs under `fixtures.researchpilot.example` are stable identifiers and do not resolve to public websites.

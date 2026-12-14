@@ -1,0 +1,665 @@
+{
+  "mode": "offline",
+  "task_count": 12,
+  "summary": {
+    "baseline": {
+      "finding_coverage": 0.7,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 0.9444444444444444,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0.3333333333333333,
+      "findings": 1.6666666666666667,
+      "search_calls": 1.9166666666666667,
+      "iterations": 1,
+      "latency_ms": 2.5280999999874134
+    },
+    "agentic": {
+      "finding_coverage": 0.75,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1.25,
+      "search_calls": 1.5833333333333333,
+      "iterations": 1.5833333333333333,
+      "latency_ms": 105.84110833334155
+    }
+  },
+  "runs": [
+    {
+      "task": "harbor",
+      "scenario": "retry",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 17.215500000020256,
+      "queries": [
+        "Assess Harbor ferry attendance and service reliability",
+        "Assess Harbor ferry attendance and service reliability outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "harbor",
+      "scenario": "retry",
+      "variant": "agentic",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 173.16370000025927,
+      "queries": [
+        "Assess Harbor ferry attendance and service reliability",
+        "Assess Harbor ferry attendance and service reliability corroboration outcomes"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": []
+    },
+    {
+      "task": "juniper",
+      "scenario": "baseline",
+      "variant": "agentic",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 63.42999999969834,
+      "queries": [
+        "Assess Juniper clinic appointment throughput",
+        "Assess Juniper clinic appointment throughput corroboration outcomes"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Juniper clinic appointment throughput corroboration outcomes"
+      ]
+    },
+    {
+      "task": "juniper",
+      "scenario": "baseline",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 0.8729999999559368,
+      "queries": [
+        "Assess Juniper clinic appointment throughput",
+        "Assess Juniper clinic appointment throughput outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "cedar",
+      "scenario": "conflict",
+      "variant": "baseline",
+      "finding_coverage": null,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 2,
+      "findings": 2,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 0.964400000157184,
+      "queries": [
+        "Assess Cedar depot overnight energy consumption",
+        "Assess Cedar depot overnight energy consumption outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "cedar",
+      "scenario": "conflict",
+      "variant": "agentic",
+      "finding_coverage": null,
+      "citation_validity": null,
+      "claim_evidence_support": null,
+      "topical_relevance": null,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 0,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 64.83359999992899,
+      "queries": [
+        "Assess Cedar depot overnight energy consumption",
+        "Assess Cedar depot overnight energy consumption Cedar depot consumed  kWh overnight. independent reconciliation"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Cedar depot overnight energy consumption Cedar depot consumed  kWh overnight. independent reconciliation"
+      ]
+    },
+    {
+      "task": "orchid",
+      "scenario": "noise",
+      "variant": "agentic",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 46.66619999989052,
+      "queries": [
+        "Review Orchid museum ticket revenue"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": []
+    },
+    {
+      "task": "orchid",
+      "scenario": "noise",
+      "variant": "baseline",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 0.6666666666666666,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 3,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 2.1655999998984043,
+      "queries": [
+        "Review Orchid museum ticket revenue",
+        "Review Orchid museum ticket revenue outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "delta",
+      "scenario": "failure",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.0763000000224565,
+      "queries": [
+        "Assess Delta bus accessibility audit",
+        "Assess Delta bus accessibility audit outcomes"
+      ],
+      "errors": [
+        "Search request failed (OSError)."
+      ],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "delta",
+      "scenario": "failure",
+      "variant": "agentic",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 184.71190000036586,
+      "queries": [
+        "Assess Delta bus accessibility audit",
+        "Assess Delta bus accessibility audit corroboration outcomes alternative source"
+      ],
+      "errors": [
+        "Search request failed (OSError)."
+      ],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Delta bus accessibility audit corroboration outcomes alternative source"
+      ]
+    },
+    {
+      "task": "cedar-farm",
+      "scenario": "cap",
+      "variant": "agentic",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 99.42570000021078,
+      "queries": [
+        "Assess Westmere farm irrigation losses"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Westmere farm irrigation losses corroboration outcomes"
+      ]
+    },
+    {
+      "task": "cedar-farm",
+      "scenario": "cap",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 0.6094000000302913,
+      "queries": [
+        "Assess Westmere farm irrigation losses"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "pine",
+      "scenario": "ready",
+      "variant": "baseline",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.088900000013382,
+      "queries": [
+        "Assess Pine archive scanning capacity",
+        "Assess Pine archive scanning capacity outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "pine",
+      "scenario": "ready",
+      "variant": "agentic",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 54.04559999988123,
+      "queries": [
+        "Assess Pine archive scanning capacity"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": []
+    },
+    {
+      "task": "marsh",
+      "scenario": "retry",
+      "variant": "agentic",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 75.88319999968007,
+      "queries": [
+        "Assess Marsh library study-room usage",
+        "Assess Marsh library study-room usage corroboration outcomes"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Marsh library study-room usage corroboration outcomes"
+      ]
+    },
+    {
+      "task": "marsh",
+      "scenario": "retry",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.2262999998711166,
+      "queries": [
+        "Assess Marsh library study-room usage",
+        "Assess Marsh library study-room usage outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "lumen",
+      "scenario": "conflict",
+      "variant": "baseline",
+      "finding_coverage": null,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 2,
+      "findings": 2,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.0905999997703475,
+      "queries": [
+        "Review Lumen grid transformer temperature",
+        "Review Lumen grid transformer temperature outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "lumen",
+      "scenario": "conflict",
+      "variant": "agentic",
+      "finding_coverage": null,
+      "citation_validity": null,
+      "claim_evidence_support": null,
+      "topical_relevance": null,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 0,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 253.48720000010871,
+      "queries": [
+        "Review Lumen grid transformer temperature",
+        "Review Lumen grid transformer temperature Lumen grid transformer peaked at  degrees Celsius. independent reconciliation"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Review Lumen grid transformer temperature Lumen grid transformer peaked at  degrees Celsius. independent reconciliation"
+      ]
+    },
+    {
+      "task": "briar",
+      "scenario": "noise",
+      "variant": "agentic",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 132.43969999984984,
+      "queries": [
+        "Assess Briar school textbook distribution"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": []
+    },
+    {
+      "task": "briar",
+      "scenario": "noise",
+      "variant": "baseline",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 0.6666666666666666,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 3,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.9304000002193789,
+      "queries": [
+        "Assess Briar school textbook distribution",
+        "Assess Briar school textbook distribution outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "quay",
+      "scenario": "ready",
+      "variant": "baseline",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.0143999998035724,
+      "queries": [
+        "Review East Quay cold-chain compliance",
+        "Review East Quay cold-chain compliance outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    },
+    {
+      "task": "quay",
+      "scenario": "ready",
+      "variant": "agentic",
+      "finding_coverage": 1.0,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 2,
+      "search_calls": 1,
+      "iterations": 1,
+      "latency_ms": 44.97209999999541,
+      "queries": [
+        "Review East Quay cold-chain compliance"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": []
+    },
+    {
+      "task": "fern",
+      "scenario": "baseline",
+      "variant": "agentic",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 2,
+      "latency_ms": 77.03440000022965,
+      "queries": [
+        "Assess Fern bridge closure durations",
+        "Assess Fern bridge closure durations corroboration outcomes"
+      ],
+      "errors": [],
+      "transitions": [
+        "planner",
+        "researcher",
+        "analyst",
+        "critic",
+        "researcher",
+        "analyst",
+        "critic",
+        "writer"
+      ],
+      "followups": [
+        "Assess Fern bridge closure durations corroboration outcomes"
+      ]
+    },
+    {
+      "task": "fern",
+      "scenario": "baseline",
+      "variant": "baseline",
+      "finding_coverage": 0.5,
+      "citation_validity": 1.0,
+      "claim_evidence_support": 1.0,
+      "topical_relevance": 1.0,
+      "unsupported_claims": 0,
+      "disputed_as_findings": 0,
+      "findings": 1,
+      "search_calls": 2,
+      "iterations": 1,
+      "latency_ms": 1.0824000000866363,
+      "queries": [
+        "Assess Fern bridge closure durations",
+        "Assess Fern bridge closure durations outcomes"
+      ],
+      "errors": [],
+      "transitions": [],
+      "followups": []
+    }
+  ]
+}

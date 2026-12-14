@@ -1,0 +1,306 @@
+[
+  {
+    "id": "harbor",
+    "objective": "Assess Harbor ferry attendance and service reliability",
+    "scenario": "retry",
+    "documents": [
+      {
+        "title": "Harbor ferry attendance",
+        "content": "Harbor ferry carried 420 riders on Tuesday.",
+        "url": "https://challenge.researchpilot.example/harbor/1"
+      },
+      {
+        "title": "Harbor ferry corroboration reliability",
+        "content": "Harbor ferry completed 18 of 20 scheduled sailings.",
+        "url": "https://challenge.researchpilot.example/harbor/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/harbor/1",
+      "https://challenge.researchpilot.example/harbor/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/harbor/1",
+      "https://challenge.researchpilot.example/harbor/2"
+    ]
+  },
+  {
+    "id": "juniper",
+    "objective": "Assess Juniper clinic appointment throughput",
+    "scenario": "baseline",
+    "documents": [
+      {
+        "title": "Juniper clinic throughput",
+        "content": "Juniper clinic completed 56 visits during the morning shift.",
+        "url": "https://challenge.researchpilot.example/juniper/1"
+      },
+      {
+        "title": "Juniper clinic outcomes staffing",
+        "content": "Juniper clinic added two intake staff during the trial.",
+        "url": "https://challenge.researchpilot.example/juniper/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/juniper/1",
+      "https://challenge.researchpilot.example/juniper/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/juniper/1",
+      "https://challenge.researchpilot.example/juniper/2"
+    ]
+  },
+  {
+    "id": "cedar",
+    "objective": "Assess Cedar depot overnight energy consumption",
+    "scenario": "conflict",
+    "documents": [
+      {
+        "title": "Cedar depot consumption audit",
+        "content": "Cedar depot consumed 120 kWh overnight.",
+        "url": "https://challenge.researchpilot.example/cedar/1"
+      },
+      {
+        "title": "Cedar depot consumption log",
+        "content": "Cedar depot consumed 160 kWh overnight.",
+        "url": "https://challenge.researchpilot.example/cedar/2"
+      }
+    ],
+    "expected": [],
+    "relevant": [
+      "https://challenge.researchpilot.example/cedar/1",
+      "https://challenge.researchpilot.example/cedar/2"
+    ]
+  },
+  {
+    "id": "orchid",
+    "objective": "Review Orchid museum ticket revenue",
+    "scenario": "noise",
+    "documents": [
+      {
+        "title": "Orchid museum ticket audit",
+        "content": "Orchid museum collected 750 credits in ticket revenue.",
+        "url": "https://challenge.researchpilot.example/orchid/1"
+      },
+      {
+        "title": "Independent pottery furnace notes",
+        "content": "The pottery furnace reached 600 degrees before the glazing test.",
+        "url": "https://challenge.researchpilot.example/orchid/noise"
+      },
+      {
+        "title": "Orchid museum ticket receipts",
+        "content": "Orchid museum issued 75 paid tickets in May.",
+        "url": "https://challenge.researchpilot.example/orchid/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/orchid/1",
+      "https://challenge.researchpilot.example/orchid/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/orchid/1",
+      "https://challenge.researchpilot.example/orchid/2"
+    ]
+  },
+  {
+    "id": "delta",
+    "objective": "Assess Delta bus accessibility audit",
+    "scenario": "failure",
+    "documents": [
+      {
+        "title": "Delta bus accessibility audit",
+        "content": "Delta bus audit checked 32 boarding ramps.",
+        "url": "https://challenge.researchpilot.example/delta/1"
+      },
+      {
+        "title": "Delta bus corroboration accessibility survey",
+        "content": "Delta bus audit found 4 ramps with damaged rails.",
+        "url": "https://challenge.researchpilot.example/delta/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/delta/1",
+      "https://challenge.researchpilot.example/delta/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/delta/1",
+      "https://challenge.researchpilot.example/delta/2"
+    ]
+  },
+  {
+    "id": "cedar-farm",
+    "objective": "Assess Westmere farm irrigation losses",
+    "scenario": "cap",
+    "documents": [
+      {
+        "title": "Westmere farm irrigation losses",
+        "content": "Westmere farm lost 12 litres during valve calibration.",
+        "url": "https://challenge.researchpilot.example/cedar-farm/1"
+      },
+      {
+        "title": "Westmere farm corroboration field notes",
+        "content": "Westmere farm recorded a 6 percent leak rate.",
+        "url": "https://challenge.researchpilot.example/cedar-farm/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/cedar-farm/1",
+      "https://challenge.researchpilot.example/cedar-farm/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/cedar-farm/1",
+      "https://challenge.researchpilot.example/cedar-farm/2"
+    ]
+  },
+  {
+    "id": "pine",
+    "objective": "Assess Pine archive scanning capacity",
+    "scenario": "ready",
+    "documents": [
+      {
+        "title": "Pine archive scanning capacity",
+        "content": "Pine archive scanned 880 pages during the pilot.",
+        "url": "https://challenge.researchpilot.example/pine/1"
+      },
+      {
+        "title": "Pine archive quality report",
+        "content": "Pine archive re-scanned 41 pages after quality review.",
+        "url": "https://challenge.researchpilot.example/pine/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/pine/1",
+      "https://challenge.researchpilot.example/pine/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/pine/1",
+      "https://challenge.researchpilot.example/pine/2"
+    ]
+  },
+  {
+    "id": "marsh",
+    "objective": "Assess Marsh library study-room usage",
+    "scenario": "retry",
+    "documents": [
+      {
+        "title": "Marsh library study-room usage",
+        "content": "Marsh library recorded 88 study-room bookings.",
+        "url": "https://challenge.researchpilot.example/marsh/1"
+      },
+      {
+        "title": "Marsh library corroboration booking audit",
+        "content": "Marsh library saw peak occupancy at 16:00.",
+        "url": "https://challenge.researchpilot.example/marsh/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/marsh/1",
+      "https://challenge.researchpilot.example/marsh/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/marsh/1",
+      "https://challenge.researchpilot.example/marsh/2"
+    ]
+  },
+  {
+    "id": "lumen",
+    "objective": "Review Lumen grid transformer temperature",
+    "scenario": "conflict",
+    "documents": [
+      {
+        "title": "Lumen grid transformer temperature audit",
+        "content": "Lumen grid transformer peaked at 62 degrees Celsius.",
+        "url": "https://challenge.researchpilot.example/lumen/1"
+      },
+      {
+        "title": "Lumen grid transformer temperature log",
+        "content": "Lumen grid transformer peaked at 68 degrees Celsius.",
+        "url": "https://challenge.researchpilot.example/lumen/2"
+      }
+    ],
+    "expected": [],
+    "relevant": [
+      "https://challenge.researchpilot.example/lumen/1",
+      "https://challenge.researchpilot.example/lumen/2"
+    ]
+  },
+  {
+    "id": "briar",
+    "objective": "Assess Briar school textbook distribution",
+    "scenario": "noise",
+    "documents": [
+      {
+        "title": "Briar school textbook distribution",
+        "content": "Briar school distributed 360 textbooks at the main campus.",
+        "url": "https://challenge.researchpilot.example/briar/1"
+      },
+      {
+        "title": "Independent pottery furnace notes",
+        "content": "The pottery furnace reached 600 degrees before the glazing test.",
+        "url": "https://challenge.researchpilot.example/briar/noise"
+      },
+      {
+        "title": "Briar school textbook distribution annex",
+        "content": "Briar school delivered 120 textbooks to the satellite campus.",
+        "url": "https://challenge.researchpilot.example/briar/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/briar/1",
+      "https://challenge.researchpilot.example/briar/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/briar/1",
+      "https://challenge.researchpilot.example/briar/2"
+    ]
+  },
+  {
+    "id": "quay",
+    "objective": "Review East Quay cold-chain compliance",
+    "scenario": "ready",
+    "documents": [
+      {
+        "title": "East Quay cold-chain inspection",
+        "content": "East Quay inspected 45 refrigerated shipments.",
+        "url": "https://challenge.researchpilot.example/quay/1"
+      },
+      {
+        "title": "East Quay cold-chain compliance register",
+        "content": "East Quay identified two refrigeration excursions.",
+        "url": "https://challenge.researchpilot.example/quay/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/quay/1",
+      "https://challenge.researchpilot.example/quay/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/quay/1",
+      "https://challenge.researchpilot.example/quay/2"
+    ]
+  },
+  {
+    "id": "fern",
+    "objective": "Assess Fern bridge closure durations",
+    "scenario": "baseline",
+    "documents": [
+      {
+        "title": "Fern bridge closure bulletin",
+        "content": "Fern bridge closed for 38 minutes on Monday.",
+        "url": "https://challenge.researchpilot.example/fern/1"
+      },
+      {
+        "title": "Fern bridge outcomes maintenance log",
+        "content": "Fern bridge reopened at 10:35 on Monday.",
+        "url": "https://challenge.researchpilot.example/fern/2"
+      }
+    ],
+    "expected": [
+      "https://challenge.researchpilot.example/fern/1",
+      "https://challenge.researchpilot.example/fern/2"
+    ],
+    "relevant": [
+      "https://challenge.researchpilot.example/fern/1",
+      "https://challenge.researchpilot.example/fern/2"
+    ]
+  }
+]
