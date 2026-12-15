@@ -25,3 +25,9 @@ __pycache__/
 .pytest_cache/
 data/
 *.pyc
+
+# Local portfolio preparation
+/docs/INTERVIEW_GUIDE.md
+/docs/PROJECT_PITCH.md
+/docs/PROJECT_WALKTHROUGH.md
+/docs/RESUME_BULLETS.md

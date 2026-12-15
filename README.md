@@ -1,6 +1,8 @@
 # ResearchPilot AI
 
-**Autonomous multi-agent research and intelligence platform**
+[![CI](https://github.com/Rohan08125/researchpilot-ai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rohan08125/researchpilot-ai/actions/workflows/ci.yml)
+
+**Agentic research with evidence verification and bounded follow-up searches**
 
 ResearchPilot AI takes a research objective, builds a search plan, gathers evidence, checks proposed claims, and renders a cited report. The critic can request a second search before the writer publishes the report. This project focuses on research decisions, evidence quality and bounded execution.
 
@@ -98,65 +100,51 @@ curl -X POST http://127.0.0.1:18001/sessions \
   -d '{"objective":"Compare Cedar and Flint telemetry","depth":"quick"}'
 ```
 
-## Evaluation
+## Offline fixture evaluation
 
-Run `python -m pytest -q` and `python -m evaluation.evaluate` with the environment Python. Use `--output PATH` to keep successive benchmark runs. Scoring uses 15 tasks and 30 original CC0 fixture documents. Each mode can spend two searches, four source slots, two iterations and 15 seconds per objective. The baseline issues two predetermined queries in one pass. The graph plans one initial query and spends a second one only if the critic requests follow-up. Both use the same fixture searcher and extractive analysis. Task order alternates between baseline-first and agentic-first.
-
-| Metric | Per-task definition |
-| --- | --- |
-| Task completion | 1 if a report contains at least one emitted claim, otherwise 0 |
-| Finding coverage | Fraction of annotated normalized claim–URL pairs present in emitted claims |
-| Citation validity | Fraction of emitted claims whose source ID resolves to a URL included in the report |
-| Claim–evidence support | Fraction of emitted claims whose text equals a normalized, traceable excerpt from that claim's cited source |
-| Unsupported claim rate | Fraction of emitted claims failing the deterministic support check |
-| Latency | Wall-clock milliseconds for the workflow, excluding chart generation |
-| Tool calls | Attempted search invocations, including failed calls |
-| Iterations | Passes through the research stage |
-| Tokens | Provider-reported usage when available. Offline values are null |
-
-Reported rates are macro-averages over 15 tasks. Claim-based rates are recorded as zero when there are no emitted claims. These checks measure coverage and exact provenance. Live semantic entailment and source quality are model judgments and require a separate evaluation. The fixture baseline uses the same extractor, so high offline support is expected for both workflows.
-
-### Measured offline results
-
-Python 3.11.9 on Windows. Each workflow completed all 15 tasks.
+The **12-task challenge** compares a single-pass baseline against the agentic workflow with matched per-task limits. The cases cover incomplete retrieval, contradictory evidence, distractors, search failure, and budget exhaustion. Finding coverage uses the 10 cases with settled reference findings.
 
 | Metric | Single-pass baseline | Agentic workflow |
 | --- | ---: | ---: |
-| Task completion | 100% | 100% |
-| Ground-truth finding coverage | 100% | 100% |
-| Citation validity | 100% | 100% |
-| Exact claim–evidence support | 100% | 100% |
-| Unsupported claim rate | 0% | 0% |
-| Mean latency | 2.89 ms | 42.58 ms |
-| Mean search calls | 1.73 | 1.00 |
-| Mean research iterations | 1.00 | 1.00 |
-| Provider tokens | Unavailable | Unavailable |
+| Finding coverage | 70% | 75% |
+| Topical relevance | 94.44% | 100% |
+| Disputed claims presented as findings (total) | 4 | 0 |
+| Mean search calls | 1.92 | 1.58 |
+| Mean wall-clock latency | 2.53 ms | 105.84 ms |
 
-The graph used fewer search calls and took longer. The initial query returned enough fixture evidence to avoid critic follow-ups on all 15 tasks. The automated tests exercise follow-up routing, failed searches and upper bounds separately.
+The agentic workflow recovered an additional annotated finding, withheld four disputed claims, and made fewer searches. Its mean latency was **103.31 ms higher** on this fixture run. These results measure deterministic fixture behavior and wall-clock time. Live LLM validation remains pending.
 
-[Per-task CSV](evaluation/results/offline_runs.csv) · [JSON results](evaluation/results/offline_results.json) · [Comparison chart](evaluation/results/offline_comparison.png)
+![Offline 12-task challenge benchmark comparing the single-pass and agentic workflows](evaluation/results/challenge_comparison.png)
 
-Local validation covered browser submission to the running API, SQLite session persistence, cited Markdown and PDF, and 20 automated tests. Live Groq and Tavily execution requires credentials that were unavailable during validation. Docker was unavailable on the validation machine.
+[Challenge dataset](evaluation/challenge.json) · [Per-task CSV](evaluation/results/challenge_runs.csv) · [JSON results](evaluation/results/challenge_results.json)
 
-## Limitations and future work
+The original **15-task offline fixture benchmark** remains available. The release audit rerun achieved 100% annotated finding coverage, citation validity, and exact excerpt support for both workflows. [Original benchmark results](evaluation/results/offline_results.json)
 
-The offline corpus covers fictional pilots with short, internally consistent excerpts. It does not test real-world ambiguity, adversarial evidence or source independence. Live citations depend on the quality and context of Tavily's retrieved text and critic judgments. The local API has no authentication. SQLite stores session snapshots, while LangGraph checkpoints stay in memory for a single job. Direct URL fetch and calculation are typed helpers available for controlled extension. The default flow uses search-provided text. Human approval, durable job queues, independently annotated long-form evidence and authenticated deployment are future improvements.
+Run the test suite and both benchmarks with the project’s Python 3.11 environment:
 
-## Portfolio materials
+```bash
+python -m pip check
+python -m pytest -q
+python -m evaluation.challenge
+python -m evaluation.evaluate --output .runtime/offline-reproduction
+```
 
-- [Final release report](docs/FINAL_RELEASE_REPORT.md)
-- [Beginner guide and exercises](docs/BEGINNER_GUIDE.md)
-- [Code map](docs/CODE_MAP.md)
-- [Two-minute technical pitch and demo](docs/PROJECT_PITCH.md)
+## Release verification
+
+The [release audit](docs/FINAL_RELEASE_REPORT.md) recorded **23 passing tests** on Python 3.11.9. The tests cover relevance filtering, conflict-triggered follow-up, fail-closed verification without a live judgment, persistence, and report exports. GitHub Actions installs the pinned requirements and runs `pip check` and `pytest` in offline mode without API credentials.
+
+The evidence checks use lexical relevance and exact excerpts in offline mode. They can miss paraphrases or conflicts expressed differently. Docker execution and live Groq and Tavily validation remain pending.
+
+## Technical documentation
 
 - [Architecture and trust boundaries](docs/ARCHITECTURE.md)
-- [Walkthrough and two-minute presentation](docs/PROJECT_WALKTHROUGH.md)
-- [40 interview questions and answers](docs/INTERVIEW_GUIDE.md)
-- [Resume bullets](docs/RESUME_BULLETS.md)
-- [Release audit and live validation status](docs/RELEASE_AUDIT.md)
+- [Beginner guide and exercises](docs/BEGINNER_GUIDE.md)
+- [Code map](docs/CODE_MAP.md)
+- [Final release report](docs/FINAL_RELEASE_REPORT.md)
+- [Live validation status](docs/RELEASE_AUDIT.md)
 
-**GitHub description** · Bounded multi-agent research with LangGraph, evidence verification, cited reports, and a reproducible comparison against a single-pass baseline.
+## Acknowledgements
 
-**Suggested topics** · `agentic-ai`, `langgraph`, `langchain`, `multi-agent-systems`, `evidence-verification`, `llm-evaluation`, `fastapi`, `streamlit`, `python`
+AI assistance was used in implementation, testing, documentation, and release preparation. The reported test and benchmark results come from recorded runs.
 
-Implementation and fixture text are original. API references include [LangGraph StateGraph](https://reference.langchain.com/python/langgraph/graph/state/StateGraph), [ChatGroq](https://docs.langchain.com/oss/python/integrations/chat/groq), [Tavily Search](https://docs.tavily.com/documentation/api-reference/endpoint/search) and [Streamlit fragments](https://docs.streamlit.io/develop/api-reference/execution-flow/st.fragment). The software uses the [MIT License](LICENSE). Fixture records use [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+The software uses the [MIT License](LICENSE). The synthetic fixture records use [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). API references include [LangGraph StateGraph](https://reference.langchain.com/python/langgraph/graph/state/StateGraph), [ChatGroq](https://docs.langchain.com/oss/python/integrations/chat/groq), [Tavily Search](https://docs.tavily.com/documentation/api-reference/endpoint/search), and [Streamlit fragments](https://docs.streamlit.io/develop/api-reference/execution-flow/st.fragment).

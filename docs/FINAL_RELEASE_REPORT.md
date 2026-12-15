@@ -63,17 +63,12 @@ Start the API and dashboard in separate terminals:
 
 Open [the dashboard](http://127.0.0.1:18502) and [API docs](http://127.0.0.1:18001/docs). See the [README](../README.md) for Linux and Compose commands.
 
-## Verified resume bullets
-
-- Built a five-node LangGraph workflow with citation checks, claim relevance, and budget-bounded follow-up searches. Verified report generation through FastAPI, Streamlit, and SQLite.
-- Evaluated the workflow on 12 independent offline tasks, increasing settled finding coverage from 70% to 75% and withholding four disputed claims that the single-pass baseline presented as findings.
-
 ## GitHub release checklist
 
 - [x] Portable setup instructions and local ports 18001 and 18502.
-- [x] Offline benchmark artifacts, screenshots, license, and interview materials.
+- [x] Offline benchmark artifacts, screenshots, license, and technical documentation.
 - [x] Automated tests and browser/API workflow verified.
 - [x] Git exclusions for secrets, session databases, and machine-local files.
 - [ ] Run the three live tasks and independently review their source support.
 - [ ] Run Compose with a Docker engine.
-- [ ] Create the public remote and publish the reviewed files.
+- [x] Publish the reviewed files on GitHub.
